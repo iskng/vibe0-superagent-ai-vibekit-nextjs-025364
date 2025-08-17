@@ -120,3 +120,19 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* iOS-style safe area support */
+.safe-area-pb {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Mobile-first responsive design */
+@media (max-width: 640px) {
+  .min-h-screen {
+    min-height: 100dvh;
+  }
+}
